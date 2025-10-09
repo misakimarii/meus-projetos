@@ -9,14 +9,21 @@ body {
     font-family: "Roboto", sans-serif;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 /* INICIO NAV */
 
 .nav {
-    background-color: #000;
+    background-color:  #0D1B2A;
     height: 80px;
     width: 100%;
     display: flex;
     justify-content: flex-end;
+    position: sticky;
+    top: 0;
+    z-index: 9;
 }
 
 .nav-list {
@@ -42,10 +49,10 @@ body {
 
 .main {
     width: 100%;
-    background-color: #c8c8c8;
+    background-color: #1B263B;
     height: calc(100vh - 80px);
     display: flex;
-    background-image: url("../img/programador.png");
+    background-image: url("/img/eu-programando.png");
     align-items: center;
     padding-left: 10%;
 }
@@ -65,7 +72,8 @@ body {
 
 .call-to-action {
     cursor: pointer;
-    background-color: #fff;
+    background-color:#415A77;
+    color: #fff;
     border: 0;
     padding: 14px;
     border-radius: 4px;
@@ -74,6 +82,7 @@ body {
 }
 
 .call-to-action:hover {
+    background-color: #00C9A7;
     transform: scale(1.1);
 }
 
@@ -101,7 +110,7 @@ body {
 
 .sobre img {
     max-width: 450px;
-    border-radius: 8px;
+    border-radius: 25px;
 }
 
 .sobre h2 {
@@ -155,7 +164,7 @@ body {
 }
 
 .action {
-    background-color: #000;
+    background-color: #415A77;
     border: 0;
     padding: 12px 28px;
     border-radius: 4px;
@@ -178,8 +187,8 @@ footer {
     display: flex;
     width: 100%;
     padding: 2%;
-    background-color: #000;
-    color: #fff;
+    background-color:  #0D1B2A;
+    color: #F5F5F5;
     justify-content: center;
     align-items: center;
 }
